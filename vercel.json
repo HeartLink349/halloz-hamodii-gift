@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/gift", "destination": "/index.html" },
+    { "source": "/for-you", "destination": "/index.html" }
+  ]
+}
