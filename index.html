@@ -1,40 +1,40 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" prefix="og: https://ogp.me/ns#">
+<html lang="en" prefix="og: https://ogp.me/ns#">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>هدية صغيرة لك 💌</title>
-  <meta name="description" content="اضغط لفتح هديتك الرقمية — صُنعت بحب خصيصاً لك 🌸" />
+  <title>A Little Gift For You 💌</title>
+  <meta name="description" content="Tap to open your digital gift — made with love just for you 🌸" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="هدية صغيرة لك" />
-  <meta property="og:title" content="هدية صغيرة لك 💌" />
-  <meta property="og:description" content="اضغط لفتح هديتك الرقمية — صُنعت بحب خصيصاً لك 🌸" />
+  <meta property="og:site_name" content="A Little Gift For You" />
+  <meta property="og:title" content="A Little Gift For You 💌" />
+  <meta property="og:description" content="Tap to open your digital gift — made with love just for you 🌸" />
   <meta property="og:image" content="https://halloz-hamodii-gift.vercel.app/cover.jpg" />
   <meta property="og:image:url" content="https://halloz-hamodii-gift.vercel.app/cover.jpg" />
   <meta property="og:image:secure_url" content="https://halloz-hamodii-gift.vercel.app/cover.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="ظرف مائي كريمي مختوم بختم شمع بنفسجي ومحاط بزهور رقيقة" />
+  <meta property="og:image:alt" content="A watercolor cream envelope sealed with a lavender wax seal framed by pastel flowers" />
   <meta itemprop="image" content="https://halloz-hamodii-gift.vercel.app/cover.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="هدية صغيرة لك 💌" />
-  <meta name="twitter:description" content="اضغط لفتح هديتك الرقمية — صُنعت بحب خصيصاً لك 🌸" />
+  <meta name="twitter:title" content="A Little Gift For You 💌" />
+  <meta name="twitter:description" content="Tap to open your digital gift — made with love just for you 🌸" />
   <meta name="twitter:image" content="https://halloz-hamodii-gift.vercel.app/cover.jpg" />
   <meta name="theme-color" content="#f6f4ef" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Noto+Color+Emoji&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
   <link itemprop="thumbnailUrl" href="https://halloz-hamodii-gift.vercel.app/cover.jpg" />
   <span itemprop="thumbnail" itemscope itemtype="http://schema.org/ImageObject"><link itemprop="url" href="https://halloz-hamodii-gift.vercel.app/cover.jpg" /></span>
-  <div class="paper-grain" aria-hidden="true"></div>
+<div class="paper-grain" aria-hidden="true"></div>
 
-  <!-- زر تشغيل/كتم النغمات الخفيفة -->
-  <button class="sound-toggle" id="soundToggle" type="button" aria-label="تشغيل أو كتم الصوت" title="الصوت">
+  <!-- Optional soft music-box sound toggle -->
+  <button class="sound-toggle" id="soundToggle" type="button" aria-label="Toggle gentle chimes" title="Sound on/off">
     <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
       <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
@@ -48,35 +48,42 @@
   </button>
 
   <!-- ============================================================
-       المرحلة الأولى: مقدمة الظرف والزهور المائية المتحركة
+       STAGE 1: WATERCOLOR ENVELOPE + BLOOMING FLOWERS INTRO
   ============================================================ -->
-  <section id="introStage" aria-label="مقدمة الظرف والزهور">
+  <section id="introStage" aria-label="Floral envelope introduction">
     <canvas id="flowerCanvas" aria-hidden="true"></canvas>
 
     <div class="envelope-scene" id="envelopeScene">
-      <button class="envelope-btn" id="envelopeBtn" type="button" aria-label="اضغط لفتح الظرف">
+      <button class="envelope-btn" id="envelopeBtn" type="button" aria-label="Tap to open envelope">
         <div class="envelope-wrap">
+          <!-- Envelope Inner Back -->
           <div class="env-back"></div>
 
-          <!-- البطاقة الداخلية المزهرة -->
+          <!-- Peeking Watercolor Floral Card inside Envelope -->
           <div class="env-card" aria-hidden="true">
             <svg class="env-card-svg" viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Delicate handwritten placeholder lines on inner card -->
               <path d="M46 28 Q85 24 128 28 T174 26" stroke="#c8b7a6" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
               <path d="M58 40 Q105 37 156 41" stroke="#c8b7a6" stroke-width="1.1" stroke-linecap="round" opacity="0.55"/>
               <path d="M74 52 Q110 50 144 52" stroke="#c8b7a6" stroke-width="1.1" stroke-linecap="round" opacity="0.48"/>
+              <!-- Watercolor roses & leaves peeking on inner card -->
               <g opacity="0.88">
+                <!-- Sage leaves -->
                 <path d="M110 132 C98 112, 82 96, 68 86" stroke="#859d78" stroke-width="2" stroke-linecap="round"/>
                 <ellipse cx="78" cy="95" rx="11" ry="4.5" transform="rotate(-38 78 95)" fill="#96ad88" opacity="0.72"/>
                 <ellipse cx="89" cy="108" rx="10" ry="4.2" transform="rotate(-24 89 108)" fill="#859d78" opacity="0.68"/>
                 <path d="M112 132 C126 112, 142 98, 155 88" stroke="#859d78" stroke-width="2" stroke-linecap="round"/>
                 <ellipse cx="144" cy="96" rx="11" ry="4.5" transform="rotate(35 144 96)" fill="#96ad88" opacity="0.72"/>
                 <ellipse cx="132" cy="110" rx="9.5" ry="4" transform="rotate(20 132 110)" fill="#7d9570" opacity="0.65"/>
+                <!-- Soft coral/rose watercolor blossoms -->
                 <circle cx="112" cy="90" r="19" fill="#ef9c8e" opacity="0.52"/>
                 <circle cx="116" cy="85" r="14" fill="#e67f7c" opacity="0.58"/>
                 <circle cx="108" cy="87" r="11" fill="#f6c1a8" opacity="0.65"/>
                 <circle cx="113" cy="88" r="6" fill="#d96574" opacity="0.6"/>
+                <!-- Secondary warm peach bloom -->
                 <circle cx="96" cy="112" r="15" fill="#f3a892" opacity="0.5"/>
                 <circle cx="101" cy="116" r="12" fill="#e9847e" opacity="0.55"/>
+                <!-- Lavender tiny buds -->
                 <circle cx="84" cy="79" r="4.2" fill="#9c89bf" opacity="0.7"/>
                 <circle cx="78" cy="86" r="3.6" fill="#b39fd1" opacity="0.68"/>
                 <circle cx="90" cy="84" r="3.2" fill="#8d79b3" opacity="0.62"/>
@@ -84,7 +91,7 @@
             </svg>
           </div>
 
-          <!-- واجهة الظرف الأمامية -->
+          <!-- Envelope Front Pocket Folds -->
           <div class="env-front" aria-hidden="true">
             <svg viewBox="0 0 268 188" fill="none" xmlns="http://www.w3.org/2000/svg">
               <defs>
@@ -102,16 +109,21 @@
                   <stop offset="100%" stop-color="#e6d6ba"/>
                 </linearGradient>
               </defs>
+              <!-- Left fold -->
               <polygon points="0,0 134,98 0,188" fill="url(#envLeft)" stroke="#d9c8ac" stroke-width="0.9"/>
+              <!-- Right fold -->
               <polygon points="268,0 134,98 268,188" fill="url(#envRight)" stroke="#d9c8ac" stroke-width="0.9"/>
+              <!-- Bottom fold -->
               <path d="M0 188 L122 98 Q134 90 146 98 L268 188 Z" fill="url(#envBottom)" stroke="#d6c4a7" stroke-width="1"/>
+              <!-- Subtle watercolor corner tint -->
               <circle cx="24" cy="170" r="36" fill="#dfc9a8" opacity="0.22"/>
               <circle cx="246" cy="172" r="34" fill="#d9c1a0" opacity="0.20"/>
             </svg>
           </div>
 
-          <!-- الغطاء المثلث بالزهور وختم الشمع البنفسجي -->
+          <!-- Top Triangular Flap with Watercolor Wildflowers & Lavender Wax Seal -->
           <div class="env-flap-hinge" aria-hidden="true">
+            <!-- Outer Flap Front -->
             <div class="env-flap-face">
               <svg viewBox="0 0 268 112" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;overflow:visible;">
                 <defs>
@@ -124,25 +136,37 @@
                     <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#7c6348" flood-opacity="0.16"/>
                   </filter>
                 </defs>
+                <!-- Flap triangle -->
                 <path d="M1 1 L267 1 L143 102 Q134 109 125 102 Z" fill="url(#flapGrad)" stroke="#d8c6a8" stroke-width="1" filter="url(#flapShadow)"/>
+
+                <!-- Watercolor botanical sprig painted on the flap (faithful to Video 1) -->
                 <g opacity="0.9">
+                  <!-- Stems -->
                   <path d="M134 86 C133 65, 134 45, 135 20" stroke="#7d9472" stroke-width="1.5" stroke-linecap="round"/>
                   <path d="M134 84 C122 68, 108 54, 96 39" stroke="#849b79" stroke-width="1.35" stroke-linecap="round"/>
                   <path d="M134 84 C146 68, 160 54, 172 38" stroke="#849b79" stroke-width="1.35" stroke-linecap="round"/>
                   <path d="M134 78 C126 62, 118 44, 114 25" stroke="#8ea382" stroke-width="1.2" stroke-linecap="round"/>
                   <path d="M134 78 C144 60, 152 43, 156 26" stroke="#8ea382" stroke-width="1.2" stroke-linecap="round"/>
+
+                  <!-- Tiny leaves -->
                   <ellipse cx="117" cy="64" rx="7" ry="2.8" transform="rotate(-38 117 64)" fill="#8fa782" opacity="0.78"/>
                   <ellipse cx="151" cy="63" rx="7" ry="2.8" transform="rotate(36 151 63)" fill="#8fa782" opacity="0.78"/>
                   <ellipse cx="123" cy="48" rx="6" ry="2.4" transform="rotate(-55 123 48)" fill="#9ab18e" opacity="0.72"/>
                   <ellipse cx="145" cy="47" rx="6" ry="2.4" transform="rotate(52 145 47)" fill="#9ab18e" opacity="0.72"/>
+
+                  <!-- Lavender clusters along center & left stem -->
                   <circle cx="135" cy="18" r="3.4" fill="#9a82bf" opacity="0.85"/>
                   <circle cx="131" cy="24" r="3.2" fill="#b39cd4" opacity="0.82"/>
                   <circle cx="139" cy="25" r="3.1" fill="#8e76b5" opacity="0.8"/>
                   <circle cx="135" cy="31" r="3.4" fill="#ab93cc" opacity="0.82"/>
+
+                  <!-- Cornflower blue wildflower buds -->
                   <circle cx="114" cy="24" r="4.2" fill="#89a1d4" opacity="0.78"/>
                   <circle cx="110" cy="29" r="3.1" fill="#a2b7e2" opacity="0.75"/>
                   <circle cx="157" cy="26" r="4.3" fill="#8ca3d6" opacity="0.76"/>
                   <circle cx="161" cy="31" r="3" fill="#a7bae3" opacity="0.74"/>
+
+                  <!-- Dusty rose / coral mini blossoms -->
                   <g transform="translate(96, 38)">
                     <circle cx="0" cy="-3" r="3.3" fill="#e59aaa" opacity="0.8"/>
                     <circle cx="3" cy="1" r="3.3" fill="#ebabb8" opacity="0.78"/>
@@ -155,6 +179,7 @@
                     <circle cx="-3" cy="1" r="3.2" fill="#e09285" opacity="0.8"/>
                     <circle cx="0" cy="0" r="1.8" fill="#f5d58c"/>
                   </g>
+                  <!-- Soft cream tiny daisy near center -->
                   <g transform="translate(135, 50)">
                     <circle cx="0" cy="-3.5" r="2.8" fill="#fffdf7" opacity="0.92"/>
                     <circle cx="3.5" cy="0" r="2.8" fill="#fffdf7" opacity="0.92"/>
@@ -165,6 +190,7 @@
                 </g>
               </svg>
 
+              <!-- Lavender Wax Seal -->
               <div class="wax-seal">
                 <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <defs>
@@ -174,18 +200,23 @@
                       <stop offset="100%" stop-color="#8369a4"/>
                     </radialGradient>
                   </defs>
+                  <!-- Organic wax blob -->
                   <path d="M20 4 C27 3.5, 34 8, 35.5 15.5 C37 22, 33.5 31.5, 26 34.8 C19.5 37.5, 10.2 34.5, 6.2 28 C2.5 22, 4.8 11.5, 11 7 C14 4.8, 16.5 4.2, 20 4 Z"
                         fill="url(#waxGrad)" stroke="#7a609b" stroke-width="0.6"/>
+                  <!-- Inner embossed rim -->
                   <circle cx="20" cy="19.5" r="10.2" stroke="rgba(255,255,255,0.34)" stroke-width="1.2" fill="rgba(122,94,158,0.16)"/>
+                  <!-- Tiny embossed heart inside wax seal -->
                   <path d="M20 23.6 C20 23.6, 15.2 20.6, 15.2 17.6 C15.2 16, 16.4 15, 17.8 15 C18.8 15, 19.6 15.6, 20 16.4 C20.4 15.6, 21.2 15, 22.2 15 C23.6 15, 24.8 16, 24.8 17.6 C24.8 20.6, 20 23.6, 20 23.6 Z"
                         fill="rgba(255,255,255,0.45)"/>
                 </svg>
               </div>
             </div>
 
+            <!-- Inner Flap Backside (visible when flipped open) -->
             <div class="env-flap-face back-side">
               <svg viewBox="0 0 268 112" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
                 <path d="M1 1 L267 1 L143 102 Q134 109 125 102 Z" fill="#eadcc4" stroke="#d5c3a6" stroke-width="1"/>
+                <!-- Subtle wax seal silhouette peeking at the open flap tip -->
                 <circle cx="134" cy="100" r="11" fill="#b49bce" opacity="0.72"/>
               </svg>
             </div>
@@ -193,112 +224,96 @@
         </div>
       </button>
 
-      <div class="tap-prompt" id="tapPrompt">اضغط للفتح</div>
+      <div class="tap-prompt" id="tapPrompt">Tap to open</div>
     </div>
 
-    <button class="bloom-cue" id="bloomCue" type="button">اضغط للمتابعة</button>
+    <button class="bloom-cue" id="bloomCue" type="button">Tap to continue</button>
   </section>
 
   <!-- ============================================================
-       المرحلة الثانية: بطاقة الهدية التفاعلية بالعربية مع الصور
+       STAGE 2: INTERACTIVE GIFT CARD
   ============================================================ -->
-  <main id="giftStage" aria-label="بطاقة الهدية الرقمية">
+  <main id="giftStage" aria-label="Digital gift card">
     <div class="ambient-layer" id="ambientLayer" aria-hidden="true"></div>
     <div class="confetti-dots" id="confettiDots" aria-hidden="true"></div>
     <canvas id="sparkleCanvas" aria-hidden="true"></canvas>
 
-    <div class="top-date-chip" aria-hidden="true"><span dir="ltr">11/12/2026</span></div>
+    <div class="top-date-chip" aria-hidden="true">11/12/2026</div>
 
     <div class="slide-viewport" id="slideViewport">
-      <!-- الشريحة 0: هالوز حمودي -->
+      <!-- Slide 0: Halloz Hamodii -->
       <section class="slide" data-slide="0" aria-live="polite">
         <div class="typewriter-box" data-advance>
           <span class="typewriter-text" id="twText0"></span><span class="typing-cursor" id="twCursor0"></span>
         </div>
-        <div class="subtle-hint" id="twHint0">اضغط للمتابعة</div>
+        <div class="subtle-hint" id="twHint0">Tap to continue</div>
       </section>
 
-      <!-- الشريحة 1: صنعت لك شيئاً خاصاً -->
+      <!-- Slide 1: I made you something -->
       <section class="slide" data-slide="1" aria-live="polite">
         <div class="typewriter-box" data-advance>
           <span class="typewriter-text" id="twText1"></span><span class="typing-cursor" id="twCursor1"></span>
         </div>
-        <div class="subtle-hint" id="twHint1">اضغط للمتابعة</div>
+        <div class="subtle-hint" id="twHint1">Tap to continue</div>
       </section>
 
-      <!-- الشريحة 2: جاهز؟ (تأكد إن الواي فاي شغال كويس.. 🥹) -->
+      <!-- Slide 2: ready? (make sure ya wifi's stable.. 🥹) -->
       <section class="slide" data-slide="2" aria-live="polite">
         <div class="typewriter-box" data-advance>
           <span class="typewriter-text" id="twText2"></span><span class="typing-cursor" id="twCursor2"></span>
         </div>
-        <div class="subtle-hint" id="twHint2">اضغط للمتابعة</div>
+        <div class="subtle-hint" id="twHint2">Tap to continue</div>
       </section>
 
-      <!-- الشريحة 3: بطاقة الخدش التفاعلية -->
-      <section class="slide" data-slide="3" aria-label="بطاقة الخدش">
+      <!-- Slide 3: Interactive Scratch-Off Card -->
+      <section class="slide" data-slide="3" aria-label="Scratch off reveal">
         <div class="scratch-section">
-          <div class="scratch-instruction" id="scratchHint">امسح بإصبعك أو بالماوس لكشف الرسالة</div>
+          <div class="scratch-instruction" id="scratchHint">Rub with your finger or mouse to reveal</div>
 
           <div class="scratch-card-frame" id="scratchFrame">
             <div class="scratch-reveal-content">
-              <div class="scratch-reveal-text">أنتَ شخصي المفضّل</div>
+              <div class="scratch-reveal-text">You’re my favorite person</div>
               <div class="scratch-accent-dash" aria-hidden="true"></div>
             </div>
-            <canvas id="scratchCanvas" aria-label="طبقة الخدش"></canvas>
-            <div class="scratch-badge" id="scratchBadge">اخدش هنا</div>
+            <canvas id="scratchCanvas" aria-label="Scratch card surface"></canvas>
+            <div class="scratch-badge" id="scratchBadge">Scratch Me Up</div>
           </div>
 
           <button class="pill-btn primary-glow hidden-btn" id="afterScratchBtn" type="button">
-            التالي <span aria-hidden="true">←</span>
+            Continue <span aria-hidden="true">→</span>
           </button>
         </div>
       </section>
 
-      <!-- الشريحة 4: صورة البولارويد الأولى مع الجملة (مطابقة للفيديو) -->
+      <!-- Slide 4: Single Memory Sentence (Text Only, No Photo) -->
       <section class="slide" data-slide="4">
         <div class="memory-card-single">
-          <figure class="polaroid-single">
-            <span class="heart-sticker" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.6C12 20.6 4 15.2 4 9.5C4 6.6 6.2 4.5 8.9 4.5C10.5 4.5 11.5 5.4 12 6.4C12.5 5.4 13.5 4.5 15.1 4.5C17.8 4.5 20 6.6 20 9.5C20 15.2 12 20.6 12 20.6Z"/></svg>
-            </span>
-            <img src="/photo-1.jpg" alt="لحظة دافئة معاً في المساء" loading="eager" />
-          </figure>
+          <svg class="tiny-heart-ornament" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 20.6C12 20.6 4 15.2 4 9.5C4 6.6 6.2 4.5 8.9 4.5C10.5 4.5 11.5 5.4 12 6.4C12.5 5.4 13.5 4.5 15.1 4.5C17.8 4.5 20 6.6 20 9.5C20 15.2 12 20.6 12 20.6Z"/>
+          </svg>
           <p class="handwritten-line">
-            ما زلت أتذكر تلك الليلة التي سهرت فيها معي حتى هدأت أنفاسي أخيراً.
+            I still think about that night you stayed up until I finally exhaled.
           </p>
           <button class="pill-btn" id="memoryNextBtn" type="button">
-            التالي <span aria-hidden="true">←</span>
+            Continue <span aria-hidden="true">→</span>
           </button>
         </div>
       </section>
 
-      <!-- الشريحة 5: صورتان مائلتان مع الجملتين + التاريخ 11/12/2026 -->
+      <!-- Slide 5: Final Two Memory Sentences (Text Only, No Photos) + Literal Date 11/12/2026 -->
       <section class="slide" data-slide="5">
-        <div class="memory-duo-collage">
-          <div class="collage-grid">
-            <!-- البطاقة الأولى -->
-            <div class="collage-item item-one duo-line" id="duoItem1">
-              <figure class="polaroid-tilted tilt-right">
-                <span class="heart-sticker" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.6C12 20.6 4 15.2 4 9.5C4 6.6 6.2 4.5 8.9 4.5C10.5 4.5 11.5 5.4 12 6.4C12.5 5.4 13.5 4.5 15.1 4.5C17.8 4.5 20 6.6 20 9.5C20 15.2 12 20.6 12 20.6Z"/></svg>
-                </span>
-                <img src="/photo-2.jpg" alt="جلسة هادئة بجانب البحر" loading="eager" />
-              </figure>
-              <p class="handwritten-line caption-sm">
-                أعددت لي الشاي، ومسحت على ظهري بلطف، وتركت الصمت يحتوينا.
-              </p>
-            </div>
+        <div class="memory-duo">
+          <p class="handwritten-line duo-line first" id="duoLine1">
+            You made tea, rubbed my back, and let the silence do its thing.
+          </p>
 
-            <!-- البطاقة الثانية -->
-            <div class="collage-item item-two duo-line" id="duoItem2">
-              <figure class="polaroid-tilted tilt-left">
-                <img src="/photo-3.jpg" alt="مشي هادئ تحت أضواء الليل" loading="eager" />
-              </figure>
-              <p class="handwritten-line caption-sm">
-                ثم أرسلت لي تلك الرسالة اللطيفة لتطمئن عليّ قبل اجتماعي.
-              </p>
-            </div>
+          <div class="duo-separator" id="duoSep" aria-hidden="true">
+            <span></span><i></i><span></span>
           </div>
+
+          <p class="handwritten-line duo-line second" id="duoLine2">
+            Then you sent that dumb little check-in text before my meeting.
+          </p>
 
           <div class="date-keepsake" id="dateKeepsake">
             <svg class="floral-divider" viewBox="0 0 120 20" fill="none" aria-hidden="true">
@@ -306,29 +321,28 @@
               <path d="M74 10 H114" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
               <path d="M60 14.5 C60 14.5 54.5 11 54.5 7.8 C54.5 6 55.8 4.8 57.5 4.8 C58.6 4.8 59.5 5.4 60 6.3 C60.5 5.4 61.4 4.8 62.5 4.8 C64.2 4.8 65.5 6 65.5 7.8 C65.5 11 60 14.5 60 14.5 Z" fill="currentColor" opacity="0.85"/>
             </svg>
-            <div class="date-pill" aria-label="التاريخ 11/12/2026"><span dir="ltr">11/12/2026</span></div>
+            <div class="date-pill" aria-label="Date 11/12/2026">11/12/2026</div>
           </div>
 
           <div class="finale-actions" id="finaleActions">
             <button class="pill-btn" id="replayBtn" type="button">
-              <span aria-hidden="true">↺</span> إعادة من الظرف
+              <span aria-hidden="true">↺</span> Replay from the envelope
             </button>
           </div>
         </div>
       </section>
     </div>
 
-    <!-- نقاط التنقل السفلية -->
-    <nav class="step-dots" id="stepDots" aria-label="خطوات الهدية">
-      <button class="step-dot" data-go="0" type="button" aria-label="الترحيب"></button>
-      <button class="step-dot" data-go="1" type="button" aria-label="الرسالة الثانية"></button>
-      <button class="step-dot" data-go="2" type="button" aria-label="الرسالة الثالثة"></button>
-      <button class="step-dot" data-go="3" type="button" aria-label="بطاقة الخدش"></button>
-      <button class="step-dot" data-go="4" type="button" aria-label="الذكرى الأولى"></button>
-      <button class="step-dot" data-go="5" type="button" aria-label="الذكريات والتاريخ"></button>
+    <!-- Step navigation dots -->
+    <nav class="step-dots" id="stepDots" aria-label="Gift card steps">
+      <button class="step-dot" data-go="0" type="button" aria-label="Greeting"></button>
+      <button class="step-dot" data-go="1" type="button" aria-label="Message 2"></button>
+      <button class="step-dot" data-go="2" type="button" aria-label="Message 3"></button>
+      <button class="step-dot" data-go="3" type="button" aria-label="Scratch card"></button>
+      <button class="step-dot" data-go="4" type="button" aria-label="Memory 1"></button>
+      <button class="step-dot" data-go="5" type="button" aria-label="Final memories and date"></button>
     </nav>
   </main>
-
   <script src="/app.js"></script>
 </body>
 </html>
